@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "xray-placeholder",
+      "description": "Placeholder for chest X-ray image upload",
+      "imageUrl": "https://images.unsplash.com/photo-1763144536757-d90b9144e6ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx4LXJheSUyMHNjYW58ZW58MHx8fHwxNzcxMjIxNjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "x-ray scan"
+    }
+  ]
 }
